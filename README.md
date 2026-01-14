@@ -1,5 +1,5 @@
 <div align="center">
-<img width="1200" height="475" alt="EduStream LMS Banner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+<img width="1200" height="475" alt="EduStream LMS Banner" src="https://github.com/RashedDevX/EduStream-LMS/blob/main/Screenshot_109.png" />
 
 # 🎓 EduStream LMS
 **Empowering Education through Seamless Digital Learning.**
@@ -28,9 +28,9 @@
 Tumi tomar app-er 3-ti best screens ekhane add korte parbe:
 
 <p align="center">
-  <img src="https://via.placeholder.com/400x250?text=LMS+Dashboard" width="31%" alt="LMS View 1" />
-  <img src="https://via.placeholder.com/400x250?text=Course+Player" width="31%" alt="LMS View 2" />
-  <img src="https://via.placeholder.com/400x250?text=Quiz+Interface" width="31%" alt="LMS View 3" />
+  <img src="https://github.com/RashedDevX/EduStream-LMS/blob/main/Screenshot_109.png" width="31%" alt="LMS View 1" />
+  <img src="https://github.com/RashedDevX/EduStream-LMS/blob/main/Screenshot_110.png" width="31%" alt="LMS View 2" />
+  <img src="https://github.com/RashedDevX/EduStream-LMS/blob/main/Screenshot_111.png" width="31%" alt="LMS View 3" />
 </p>
 
 ---
