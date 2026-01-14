@@ -79,4 +79,4 @@ This entire LMS platform is designed and developed from scratch by **RashedDevX*
 
 <div align="center">
   <p>Education Reimagined by <b>RashedDevX</b> 📖</p>
-</div># EduStream-LMS
+</div>
